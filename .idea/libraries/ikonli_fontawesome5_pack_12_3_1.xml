@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="ikonli-fontawesome5-pack-12.3.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../ikonli-fontawesome5-pack-12.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../ikonli-core-12.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../ikonli-swing-12.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../miglayout-core-11.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../miglayout-swing-11.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../flatlaf-3.4.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
